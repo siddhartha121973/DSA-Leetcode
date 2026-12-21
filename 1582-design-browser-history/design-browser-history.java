@@ -11,9 +11,11 @@ class BrowserHistory {
     
     public void visit(String url) {
         currHis.push(url);
-        while(!forwardHis.isEmpty()){
-            forwardHis.pop();
-        }
+        //while(!forwardHis.isEmpty()){
+        //    forwardHis.pop();
+        //}
+        forwardHis = new ArrayDeque<>();
+        
     }
     
     public String back(int steps) {
